@@ -1,1 +1,9 @@
-
+services:
+  bidder:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - GIN_MODE=release
+      - PORT=8080
+    restart: unless-stopped
